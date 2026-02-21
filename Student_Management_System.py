@@ -371,3 +371,6 @@ if __name__=='__main__':
             print("Exiting Program")
     finally:
         system.close_connection()
+        print('dlkjflk')
+
+        print('dgkjakljkfjlkjaf')
