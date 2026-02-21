@@ -6,9 +6,6 @@ from mysql.connector import Error
 
 class Student_Management_System:
      
-    
-    def __init__(self):
-        '''Initializes the system and connect to mysql server.'''
 
         try:
             #connecting to mysql server
